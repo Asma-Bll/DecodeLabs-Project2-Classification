@@ -25,6 +25,17 @@ Build a simple classification model using the Iris dataset and apply the basic m
 
 The Iris dataset is a well-known machine learning dataset containing measurements of iris flowers from three different species.
 
+## How to Run
+
+Install dependencies:
+
+pip install -r requirements.txt
+
+Run the project:
+
+python iris_classification.py
+
+
 ## Author
 
 Asma Bellali
